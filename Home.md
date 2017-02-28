@@ -4,13 +4,15 @@
 
 * [x] Linux_i686
 
-* [ ] Linux_armv7l
+* [x] Linux_armv7l
 
 * [x] Linux_aarch64
 
 * [x] Darwin
 
-* [x] Windows
+* [x] Windows_x86
+
+* [x] Windows_amd64
 
 ## Acknowledgements
 
